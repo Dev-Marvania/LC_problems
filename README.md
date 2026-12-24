@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/Dev-Marvania/LC_problems/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Dev-Marvania/LC_problems/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/Dev-Marvania/LC_problems/tree/master/1406-stone-game-iii) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Dev-Marvania/LC_problems/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [3731-find-missing-elements](https://github.com/Dev-Marvania/LC_problems/tree/master/3731-find-missing-elements) |
 ## Math
 |  |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Dev-Marvania/LC_problems/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/Dev-Marvania/LC_problems/tree/master/0162-find-peak-element) |
 | [0875-koko-eating-bananas](https://github.com/Dev-Marvania/LC_problems/tree/master/0875-koko-eating-bananas) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Dev-Marvania/LC_problems/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 ## String
 |  |
 | ------- |
